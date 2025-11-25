@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yritys Oy – Modernit ratkaisut</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f9f9f9;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, #1f1f1f, #444);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 48px;
+            letter-spacing: 1px;
+        }
+        header p {
+            font-size: 20px;
+            opacity: 0.85;
+        }
+        .section {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+        .about {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 30px;
+        }
+        .about img {
+            width: 100%;
+            max-width: 450px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .about-text {
+            flex: 1;
+            min-width: 280px;
+        }
+        .about-text h2 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+        .contact {
+            background: #fff;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            padding: 20px;
+            background: #222;
+            color: #ccc;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Yritys Oy</h1>
+    <p>Laadukkaita palveluita moderniin maailmaan</p>
+</header>
+
+<div class="section">
+    <div class="about">
+        <img src="https://via.placeholder.com/800x500?text=Yrityksen+kuva" alt="Yrityksen kuva">
+        <div class="about-text">
+            <h2>Kuka olemme</h2>
+            <p>
+                Yritys Oy tarjoaa nykyaikaisia, tehokkaita ja asiakaslähtöisiä ratkaisuja yrityksille ja yksityisille.
+                Tavoitteenamme on yhdistää ammattitaito, innovaatio ja palvelun laatu yhteen kokonaisuuteen, joka tekee
+                asiakkaidemme arjesta helpompaa ja sujuvampaa.
+            </p>
+            <p>
+                Toimimme valtakunnallisesti ja palvelemme asiakkaita eri toimialoilta. Moderni ajattelutapa ja
+                jatkuva kehitys ovat toimintamme ytimessä.
+            </p>
+        </div>
+    </div>
+</div>
+
+<div class="section contact">
+    <h2>Yhteystiedot</h2>
+    <p><strong>Sähköposti:</strong> info@yritysoy.fi</p>
+    <p><strong>Puhelin:</strong> 040 000 0000</p>
+    <p><strong>Osoite:</strong> Esimerkkikatu 1, 00100 Helsinki</p>
+
+    <img src="https://via.placeholder.com/1000x400?text=Toimiston+kuva" 
+         alt="Toimiston kuva"
+         style="width:100%; border-radius:10px; margin-top:20px;">
+</div>
+
+<footer>
+    © 2025 Yritys Oy – Kaikki oikeudet pidätetään
+</footer>
+
+</body>
+</html>
